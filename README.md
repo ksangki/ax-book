@@ -16,9 +16,12 @@ AX(AI Transformation)를 슬라이드 대신 실제로 돌아가는 시스템으
 **https://ksangki.github.io/ax-book/presentation/** (키보드 ←→ · Space로 넘김)
 
 ## 📥 다운로드
-- [PDF](AX를-만들다-v1.2.2.pdf) · [EPUB](epub/AX를-만들다-v1.2.2.epub)
+- [PDF](AX를-만들다-v1.2.3.pdf) · [EPUB](epub/AX를-만들다-v1.2.3.epub)
 - 판 이력 v1.2.2 (2026-11-07): 문체 2차 점검(한국어 표현 지침), 422곳 정리, 내용·수치 변경 없음
 - 판 이력 v1.2.1 (2026-11-01): 문체 점검, AI 문체 패턴 260곳 정리, 내용·수치 변경 없음
 
 ## 목차
 프롤로그 · PART 1 AX란 무엇인가 · PART 2 일의 재정의 · PART 3 사람을 다시 설계하다 · PART 4 레일과 신뢰 · 에필로그
+
+
+v1.2.3 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-book/epub/AX%EB%A5%BC-%EB%A7%8C%EB%93%A4%EB%8B%A4-v1.2.3.epub)
