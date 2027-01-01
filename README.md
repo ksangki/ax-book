@@ -1,4 +1,7 @@
 # AX를 만들다
+
+**최신 개정 이력** · v1.2.3 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-book/epub/AX%EB%A5%BC-%EB%A7%8C%EB%93%A4%EB%8B%A4-v1.2.3.epub)
+
 **일하는 방식을 코드로 다시 짠 6개월의 기록** · 김상기
 
 <img src="cover.jpg" width="320" alt="표지">
@@ -22,6 +25,3 @@ AX(AI Transformation)를 슬라이드 대신 실제로 돌아가는 시스템으
 
 ## 목차
 프롤로그 · PART 1 AX란 무엇인가 · PART 2 일의 재정의 · PART 3 사람을 다시 설계하다 · PART 4 레일과 신뢰 · 에필로그
-
-
-v1.2.3 (2027-01-01) · 문체 교정판. 본문 표현과 문장 흐름을 다듬었습니다. [EPUB 내려받기](https://ksangki.github.io/ax-book/epub/AX%EB%A5%BC-%EB%A7%8C%EB%93%A4%EB%8B%A4-v1.2.3.epub)
